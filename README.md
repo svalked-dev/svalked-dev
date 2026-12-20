@@ -2,7 +2,7 @@ hi, im svalked -- 13yo rust enjoyer & vibecoder
 
 ### what i build
 * **ferric** -- minecraft 1.12.2 ~~client~~/server rewritten in rust from scratch
-* **goldrustsrc** -- goldsrc engine ~~client~~~/server rewritten in rust
+* **goldrustsrc** -- goldsrc engine ~~client~~/server rewritten in rust
 * **niri-snow** -- lightweight live wallpapers for niri (about 13mb ram idle)
 
 ### setup
