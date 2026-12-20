@@ -8,4 +8,5 @@ hi, im svalked -- 13yo rust enjoyer & vibecoder
 ### setup
 * **os** -- arch
 * **wm** -- niri/xiri
+* **card/proc** rx6600/r5 5500
 * **lang** -- rust
